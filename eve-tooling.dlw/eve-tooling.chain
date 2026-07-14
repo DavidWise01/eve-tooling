@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1316
+slug  : eve-tooling
+seal  : 513a8e6c2d050ee1a54f8ef82955374656a8a4b8ab809ef3db5d19c9d1b4b0eb
+prev  : bfc0a6e9ef66fd130bcd00cee903f4c8ad720eb5398023a31edb0060a71cfa66
+link  : f5d9dae885cd7e0e3b82d5811f3bbb60f3c42aa6761e35d44d0d780e814f5aa6
+head  : 41f029ee4eaa0042c67040dc5927434f8e8446341839c86b6a09d79c5fbf30da
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
